@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Deeksha - BCA graduate skilled in Python, Java, SQL and Power BI.">
+  <title>Deeksha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#about">Deeksha<span>.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Light Mode</button>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Deeksha</h1>
+        <p class="lead">BCA graduate from Bengaluru who enjoys turning data into
+          predictions and simple, clean web pages.</p>
+        <p>I work with Python, Java, MySQL and Power BI, and I am learning front-end
+          development through the Web Development Winter Internship.</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <img class="avatar" src="images/profile.svg" alt="Illustration showing the initial D for Deeksha">
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Python</li><li>Java</li><li>C</li><li>HTML / CSS</li><li>JavaScript</li><li>MySQL</li><li>Power BI</li><li>Excel</li><li>Pandas</li><li>Scikit-learn</li><li>Machine Learning</li><li>Data Analysis</li><li>Data Visualization</li><li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/flight.svg" alt="Chart illustration for the flight delay prediction project">
+          <div class="card-body">
+            <h3>Flight Delay Prediction</h3>
+            <p>A machine learning model in Python that predicts whether a flight will be delayed from schedule and route data.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/churn.svg" alt="Chart illustration for the customer churn prediction project">
+          <div class="card-body">
+            <h3>Customer Churn Prediction</h3>
+            <p>A classification project that finds customers likely to leave so a business can act early.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/dashboard.svg" alt="Dashboard illustration for the e-commerce sales analytics project">
+          <div class="card-body">
+            <h3>E-Commerce Sales Dashboard</h3>
+            <p>A Python, SQL and Power BI dashboard that shows sales, products and regions of an Indian online store.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/intrusion.svg" alt="Shield illustration for the network intrusion detector project">
+          <div class="card-body">
+            <h3>Network Intrusion Detector</h3>
+            <p>A machine learning model that studies network traffic and flags suspicious connections as possible attacks.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/testing.svg" alt="Pipeline illustration for the continuous testing framework project">
+          <div class="card-body">
+            <h3>Continuous Testing Framework</h3>
+            <p>An AI-assisted framework that runs automated tests on a web application every time code changes through CI/CD.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/youtube.svg" alt="Play button illustration for the YouTube statistics dashboard project">
+          <div class="card-body">
+            <h3>YouTube Statistics Dashboard</h3>
+            <p>A Power BI dashboard on nearly 1,000 top YouTube channels showing subscribers, views, categories and countries.</p>
+            <a class="btn btn-small" href="#contact">Discuss Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <span class="error" id="name-error" aria-live="polite"></span>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <span class="error" id="email-error" aria-live="polite"></span>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+        <span class="error" id="message-error" aria-live="polite"></span>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Development Winter Internship - Week 3: Add JavaScript</p>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+</body>
+</html>
